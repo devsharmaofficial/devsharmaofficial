@@ -1,33 +1,60 @@
-<h1 align="center">Hi 👋, I'm Dev Sharma</h1>
-<h3 align="center">I build software products and explore practical uses of AI.</h3>
-
-- 🔭 I’m currently working on [Unsloppy](https://unsloppy.vercel.app/)
-
-- Project 2 [Inlo](https://inlo.tech)
-
-- 👯 I’m looking to collaborate on **AI tools, developer tools, and open-source projects**
-
-- 👨‍💻 All of my projects are available at [https://vercel.com/devsharmaofficialid-1470s-projects/dev-sharma-portfolio-1470](https://vercel.com/devsharmaofficialid-1470s-projects/dev-sharma-portfolio-1470)
-
-- 📫 How to reach me **devsharmaofficial.id@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1ludyYgPVaQ0v0qy9XeDO94JoVFrdqFK6/view?usp=sharing](https://drive.google.com/file/d/1ludyYgPVaQ0v0qy9XeDO94JoVFrdqFK6/view?usp=sharing)
-
-- ⚡ Fun fact **I tend to turn everyday annoyances into side project ideas.**
-
-<h3 align="left">Connect with me:</h3>
+<h1 align="center">Hey, I'm Dev Sharma.</h1><p align="center">
+  <em>I like making software that solves real annoyances.</em>
+</p><p align="center">
+  <a href="https://x.com/x_devsharma">X</a> ·
+  <a href="https://www.linkedin.com/in/devsharmaofficial/">LinkedIn</a> ·
+  <a href="https://leetcode.com/devsharma-code/">LeetCode</a> ·
+  <a href="mailto:devsharmaofficial.id@gmail.com">Email</a> ·
+  <a href="https://drive.google.com/file/d/1ludyYgPVaQ0v0qy9XeDO94JoVFrdqFK6/view?usp=sharing">Resume</a>
+</p>I build software products, usually starting with a small problem and working toward a useful prototype. Currently building Unsloppy and Inlo. Interested in product engineering, developer tools, and practical AI.
+Selected work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/devsharmaofficial/unsloppy">Unsloppy</a></h3>
+      <p>A marketplace for thoughtful, human-led creative work.</p>
+      <p><a href="https://unsloppy.vercel.app/">Live product ↗</a> · <a href="https://github.com/devsharmaofficial/unsloppy">Source ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/devsharmaofficial/frame">Frame</a></h3>
+      <p>A prototype for safer AI-agent payments, with spending policies, merchant controls, and human approvals.</p>
+      <p><a href="https://github.com/devsharmaofficial/frame">Source ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/devsharmaofficial/intake-app">Intake</a></h3>
+      <p>Collect files directly into Google Drive through a request link. Uploaders don't need a Google Drive account.</p>
+      <p><a href="https://github.com/devsharmaofficial/intake-app">Source ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/devsharmaofficial/moonis">Luna Resilience</a></h3>
+      <p>A lunar mission recovery tool for evaluating alternative landing options when timing changes affect sunlight and Earth communication windows.</p>
+      <p><a href="https://moonis.vercel.app/">Live demo ↗</a> · <a href="https://github.com/devsharmaofficial/moonis">Source ↗</a></p>
+    </td>
+  </tr>
+</table>More projects on GitHub ↗
+Tools I use
 <p align="left">
-<a href="https://twitter.com/x_devsharma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="x_devsharma" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/devsharmaofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="devsharmaofficial" height="30" width="40" /></a>
-<a href="https://instagram.com/shrv.de" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shrv.de" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/devsharma-code" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="devsharma-code" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,nodejs,postgres,supabase,redis,docker,cloudflare,git,github,figma,linux&perline=8" alt="JavaScript, TypeScript, Python, React, Next.js, Node.js, PostgreSQL, Supabase, Redis, Docker, Cloudflare, Git, GitHub, Figma and Linux" />
+</p>GitHub analytics
+<p align="left">
+  <a href="https://github.com/devsharmaofficial?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdevsharmaofficial&query=%24.public_repos&label=public%20repositories&logo=github&color=161b22&style=flat-square" alt="Public repository count" />
+  </a>
+</p><p align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=devsharmaofficial&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true" alt="GitHub statistics, including stars and commits" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs?username=devsharmaofficial&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com/?user=devsharmaofficial&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>Contribution activity
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devsharmaofficial&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity over the last 31 days" />
+</p>Contribution calendar
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devsharmaofficial/devsharmaofficial/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devsharmaofficial/devsharmaofficial/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution calendar" src="https://raw.githubusercontent.com/devsharmaofficial/devsharmaofficial/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=devsharmaofficial&show_icons=true&locale=en&layout=compact" alt="devsharmaofficial" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=devsharmaofficial&show_icons=true&locale=en" alt="devsharmaofficial" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=devsharmaofficial&" alt="devsharmaofficial" /></p>
